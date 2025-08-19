@@ -1,0 +1,9 @@
+opencv-python
+numpy
+scipy
+pandas
+scikit-learn
+tensorflow
+keras
+dlib-bin
+flask
